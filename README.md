@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Edgar Wilfredo Barrios 👋
 
-<!--
-**WilfredoBarrios/WilfredoBarrios** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 Architect of the Coding5s Learning System
+I build interactive educational ecosystems using **AI Prompt Engineering** and **Livebook**. My mission is to transform how people learn to code by focusing on engineering intuition.
 
-Here are some ideas to get you started:
+- 🛠️ **Current Focus:** Scaling Coding5s for Elixir & Python.
+- 🧪 **Specialization:** AI Prompt Architecture, Technical Curriculum Design, Interactive Learning (Livebook).
+- 📚 **Learning Ecosystems:** Elixir, Python, SQL.
+- ⚡ **Fun Fact:** I’ve spent 125+ hours on a single acrylic painting (Religious style).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### ⚡ My Ecosystem
+- [Coding5s.com](https://coding5s.com) — Learn programming by writing code.
+- [LinkedIn](https://www.linkedin.com/in/edgar-barrioslopez/) — Professional connection and networking.
+
+---
+*“Excellence is not an act, but a habit.” — Applying the Blue Lock philosophy to software architecture.*
